@@ -25,7 +25,7 @@ An enhanced Tic Tac Toe game built with **HTML**, **CSS**, and **JavaScript**.
 ---
 
 ## 🚀 Live Demo
-🔗 [Play it here on GitHub Pages](https://E.Nincy.github.io/tic_tac_toe_capstone/)
+🔗 [Play it here on GitHub Pages](https://e-nincy.github.io/tic_tac_toe_capstone/)
 
 ---
 
